@@ -1,0 +1,349 @@
+type: collection.insomnia.rest/5.0
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1756466185021
+  modified: 1756466185021
+  description: ""
+collection:
+  - name: Biblioteca
+    meta:
+      id: fld_0eb961d0c0894755a0535969349d94fa
+      created: 1756466620109
+      modified: 1757095812503
+      sortKey: -1756466620109
+      description: ""
+    children:
+      - name: Usuários
+        meta:
+          id: fld_f53e7951d96548dfb5a65994ca60925c
+          created: 1756466670216
+          modified: 1756466670216
+          sortKey: -1756466670216
+          description: ""
+      - name: Livros
+        meta:
+          id: fld_2bc79736eeba4976b842e3cbd1fe3197
+          created: 1756477016668
+          modified: 1756477016668
+          sortKey: -1756477016668
+          description: ""
+  - name: App Música
+    meta:
+      id: fld_5db5dc6236f04fbe84725735ca08de31
+      created: 1757079922333
+      modified: 1757079976558
+      sortKey: -1757079922333
+      description: ""
+    children:
+      - name: Usuários
+        meta:
+          id: fld_4b0522568890472da7cdea8aa44ac5f2
+          created: 1757080035403
+          modified: 1757080035403
+          sortKey: -1757080035403
+          description: ""
+      - name: Músicas
+        meta:
+          id: fld_eb6afd6420c044f8a9b49c0117930d75
+          created: 1757096390503
+          modified: 1757096390503
+          sortKey: -1757079978868
+          description: ""
+      - name: Playlist
+        meta:
+          id: fld_203f7ba1fada47ce80c68ffbac210540
+          created: 1757096723818
+          modified: 1757096723818
+          sortKey: -1757079950600.5
+          description: ""
+      - name: playlist_musica
+        meta:
+          id: fld_9de226002a70455385acd4894f1fc8fa
+          created: 1757099216089
+          modified: 1757099216089
+          sortKey: -1757079936466.75
+          description: ""
+  - name: Loja
+    meta:
+      id: fld_4a2d3414b25b4777ab2e42bb2d6e2bb3
+      created: 1758284521736
+      modified: 1758284525646
+      sortKey: -1758284521736
+      description: ""
+    children:
+      - name: Produtos
+        meta:
+          id: fld_d1cabc1bb11446f8ae5fc1f455c48a8d
+          created: 1758284554891
+          modified: 1758284554891
+          sortKey: -1758284554891
+          description: ""
+        children:
+          - url: http://localhost:3000/produtos/
+            name: Listar
+            meta:
+              id: req_6fa3e93273c0461796beec4d46a484a2
+              created: 1758284616319
+              modified: 1758289752508
+              isPrivate: false
+              description: ""
+              sortKey: -1758284616319
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.5.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/produtos
+            name: Cadastrar
+            meta:
+              id: req_9df718174a27426188d6573a0eaaa785
+              created: 1758289197108
+              modified: 1758289783373
+              isPrivate: false
+              description: ""
+              sortKey: -1758289197108
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                        "id":"5",
+                        "nome":"Tenis",
+                        "descricao":"Qualidade",
+                        "preço":"R$399,99",
+                        "quantidade":"3"
+                    }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.5.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/produtos/1
+            name: Buscar
+            meta:
+              id: req_809651f460ab418b85dea7a27fa021a0
+              created: 1758289804630
+              modified: 1758289844046
+              isPrivate: false
+              description: ""
+              sortKey: -1758289804630
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.5.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/produtos/1
+            name: Apagar
+            meta:
+              id: req_f0f5344a930445ce97698c5d18c4f679
+              created: 1758289849148
+              modified: 1758291408470
+              isPrivate: false
+              description: ""
+              sortKey: -1758289849148
+            method: DELETE
+            headers:
+              - name: User-Agent
+                value: insomnia/11.5.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/produtos/5
+            name: Atualizar
+            meta:
+              id: req_ca157e4acfe249f38d34770c690042b8
+              created: 1758290011897
+              modified: 1758290095111
+              isPrivate: false
+              description: ""
+              sortKey: -1758290011897
+            method: PATCH
+            body:
+              mimeType: application/json
+              text: |
+                {
+                  "nome": "Bola"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.5.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: Pedidos
+        meta:
+          id: fld_7870f92ffd4c4001a27f3f3c7164493c
+          created: 1758290113101
+          modified: 1758290113101
+          sortKey: -1758284538313.5
+          description: ""
+        children:
+          - url: http://localhost:3000/pedidos/
+            name: Listar
+            meta:
+              id: req_0221b96e55fc481d876671404cdd05fb
+              created: 1758290113106
+              modified: 1758290149379
+              isPrivate: false
+              description: ""
+              sortKey: -1758284616319
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.5.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/pedidos/11
+            name: Buscar
+            meta:
+              id: req_34a77b58df674d699509deb9dbf5db55
+              created: 1758290113112
+              modified: 1758291125902
+              isPrivate: false
+              description: ""
+              sortKey: -1758289804630
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.5.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/pedidos/10
+            name: Atualizar
+            meta:
+              id: req_dafd19ee56e94cdaae16c15f1a640a36
+              created: 1758290113115
+              modified: 1758291337165
+              isPrivate: false
+              description: ""
+              sortKey: -1758290011897
+            method: PATCH
+            body:
+              mimeType: application/json
+              text: |
+                {
+                  "status": "enviado"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.5.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: Clientes
+        meta:
+          id: fld_81c155e5d68e43b3a561300beb7a9b31
+          created: 1758290572259
+          modified: 1758290572259
+          sortKey: -1758284530024.75
+          description: ""
+        children:
+          - url: http://localhost:3000/clientes/
+            name: Listar
+            meta:
+              id: req_4b6c8aab5b114ab693178e328d39d935
+              created: 1758290572260
+              modified: 1758290618184
+              isPrivate: false
+              description: ""
+              sortKey: -1758284616319
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.5.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/clientes/55
+            name: Buscar
+            meta:
+              id: req_695d9a0b1cbf42ab88916a797882f7f5
+              created: 1758290572263
+              modified: 1758290607267
+              isPrivate: false
+              description: ""
+              sortKey: -1758289804630
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.5.0
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1756466227310
+    modified: 1756466227310
+environments:
+  name: Base Environment
+  meta:
+    id: env_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1756466227147
+    modified: 1756466227147
+    isPrivate: false
